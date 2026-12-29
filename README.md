@@ -10,18 +10,18 @@ Full-stack engineer based in Japan with over 15 years of experience. I build web
 
 | Project | What it does / 主な機能 |
 | --- | --- |
-| [jp-station-data](https://github.com/takumi-dev/jp-station-data) · [jp-rail-data](https://github.com/takumi-dev/jp-rail-data) | Japanese railway station and line datasets / 日本の鉄道駅・路線データ |
-| [jp-access-parser](https://github.com/takumi-dev/jp-access-parser) | Parse transport access descriptions / 交通アクセス文の構造化 |
-| [jp-station-picker](https://github.com/takumi-dev/jp-station-picker) · [jp-station-resolver](https://github.com/takumi-dev/jp-station-resolver) | Station selection and resolution / 駅選択・名寄せ |
-| [jp-station-autocomplete](https://github.com/takumi-dev/jp-station-autocomplete) · [npm](https://www.npmjs.com/package/jp-station-autocomplete) · [Demo](https://takumi-dev.github.io/jp-station-autocomplete/) | Japanese station-name suggestions / 漢字・かな・英字による駅名入力補完 |
-| [jp-nearest-station](https://github.com/takumi-dev/jp-nearest-station) · [npm](https://www.npmjs.com/package/jp-nearest-station) · [Demo](https://takumi-dev.github.io/jp-nearest-station/) | Nearest station by coordinates / 緯度・経度から最寄り駅を検索 |
-| [jp-station-catchment](https://github.com/takumi-dev/jp-station-catchment) · [npm](https://www.npmjs.com/package/jp-station-catchment) · [Demo](https://takumi-dev.github.io/jp-station-catchment/) | Nearest-station areas as GeoJSON / 最寄り駅ごとの区域を地図に表示 |
-| [jp-rail-map](https://github.com/takumi-dev/jp-rail-map) · [npm](https://www.npmjs.com/package/jp-rail-map) · [Demo](https://takumi-dev.github.io/jp-rail-map/) | Railway map layers as SVG and GeoJSON / 鉄道路線図を取得 |
-| [jp-place-points](https://github.com/takumi-dev/jp-place-points) · [npm](https://www.npmjs.com/package/jp-place-points) · [Demo](https://takumi-dev.github.io/jp-place-points/) | Japanese prefecture and municipality reference points / 都道府県・市区町村の代表座標 |
-| [jp-postcode-points](https://github.com/takumi-dev/jp-postcode-points) · [npm](https://www.npmjs.com/package/jp-postcode-points) · [Demo](https://takumi-dev.github.io/jp-postcode-points/) | Match postcodes with local point data / 郵便番号と手元の地点データを照合 |
-| [world-place-points](https://github.com/takumi-dev/world-place-points) · [npm](https://www.npmjs.com/package/world-place-points) · [Demo](https://takumi-dev.github.io/world-place-points/) | Offline country and territory locations / 世界の国・地域の代表座標 |
-| [jp-rail-proximity](https://github.com/takumi-dev/jp-rail-proximity) · [jp-rail-matcher](https://github.com/takumi-dev/jp-rail-matcher) | Distance to rail lines and GPS matching / 線路への距離判定・GPS照合 |
-| [kukakuzu](https://github.com/takumi-dev/kukakuzu) | Identify parcel-plan images / 土地の区画図画像の抽出 |
+| [jp-station-data](https://github.com/takumi-dev/jp-station-data) · [jp-rail-data](https://github.com/takumi-dev/jp-rail-data) | 日本の鉄道駅・路線データ / Japanese railway station and line datasets |
+| [jp-access-parser](https://github.com/takumi-dev/jp-access-parser) | 交通アクセス文の構造化 / Parse transport access descriptions |
+| [jp-station-picker](https://github.com/takumi-dev/jp-station-picker) · [jp-station-resolver](https://github.com/takumi-dev/jp-station-resolver) | 駅選択・名寄せ / Station selection and resolution |
+| [jp-station-autocomplete](https://github.com/takumi-dev/jp-station-autocomplete) | 漢字・かな・英字による駅名入力補完 / Japanese station-name suggestions |
+| [jp-nearest-station](https://github.com/takumi-dev/jp-nearest-station) | 緯度・経度から最寄り駅を検索 / Nearest station by coordinates |
+| [jp-station-catchment](https://github.com/takumi-dev/jp-station-catchment) | 最寄り駅ごとの区域を地図に表示 / Nearest-station areas as GeoJSON |
+| [jp-rail-map](https://github.com/takumi-dev/jp-rail-map) | 鉄道路線図を取得 / Railway map layers as SVG and GeoJSON |
+| [jp-place-points](https://github.com/takumi-dev/jp-place-points) | 都道府県・市区町村の代表座標 / Japanese prefecture and municipality reference points |
+| [jp-postcode-points](https://github.com/takumi-dev/jp-postcode-points) | 郵便番号と手元の地点データを照合 / Match postcodes with local point data |
+| [world-place-points](https://github.com/takumi-dev/world-place-points) | Offline country and territory locations / 世界の国・地域の代表座標 |
+| [jp-rail-proximity](https://github.com/takumi-dev/jp-rail-proximity) · [jp-rail-matcher](https://github.com/takumi-dev/jp-rail-matcher) | 線路への距離判定・GPS照合 / Distance to rail lines and GPS matching |
+| [kukakuzu](https://github.com/takumi-dev/kukakuzu) | 土地の区画図画像の抽出 / Identify parcel-plan images |
 
 ### Workflow & automation / 業務効率化・自動化
 
